@@ -1,4 +1,4 @@
-# Ethiopia — an Omarchy theme [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/ethiopia)
+# Ethiopia an Omarchy theme [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/ethiopia)
 
 A warm, earthen theme for [Omarchy](https://omarchy.org), built from Ethiopian
 Orthodox church painting: the cherub ceilings of Gondar, the rock-hewn churches
@@ -78,3 +78,4 @@ their own licences, and four of the six require attribution if you redistribute
 them. One (`1-angelic-ceiling-gondar.jpg`) is CC BY-SA 2.0, which means a
 modified version of *that image* must stay CC BY-SA 2.0. See
 [CREDITS.md](CREDITS.md) for the per-file breakdown before you reuse them.
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/ethiopia)
