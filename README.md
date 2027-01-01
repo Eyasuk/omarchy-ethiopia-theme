@@ -1,5 +1,5 @@
 # Ethiopia — an Omarchy theme
-
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/ethiopia)
 A warm, earthen theme for [Omarchy](https://omarchy.org), built from Ethiopian
 Orthodox church painting: the cherub ceilings of Gondar, the rock-hewn churches
 of Lalibela, illuminated Gospel panels, and the folk narrative canvases of the
